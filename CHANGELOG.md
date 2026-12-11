@@ -1,3 +1,9 @@
+## [0.1.22](https://github.com/Alestrix/arpscanweb/compare/v0.1.21...v0.1.22) (2026-12-11)
+
+### Chores
+
+* **deps:** update nginx docker tag to v1.31.11 ([c9ce68a](https://github.com/Alestrix/arpscanweb/commit/c9ce68a81348c1faa0934dd5000c8e853b0d98fe))
+
 ## [0.1.21](https://github.com/Alestrix/arpscanweb/compare/v0.1.20...v0.1.21) (2026-11-24)
 
 ### Chores
